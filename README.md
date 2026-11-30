@@ -1,6 +1,3 @@
-# simulador-sistema-solar-python
-Aplicación de escritorio en Python (Tkinter) para gestionar un sistema solar con CRUD en PostgreSQL, simulación 3D interactiva, órbitas de Kepler y gráficas estadísticas con Matplotlib.
-
 # 🌌 Sistema Solar - Simulación 3D y Gestión de Cuerpos Celestes
 
 Aplicación de escritorio desarrollada en **Python** con **Tkinter** que permite gestionar y visualizar un sistema solar interactivo, combinando un panel CRUD de cuerpos celestes con una simulación 3D animada y análisis estadístico de los datos. La persistencia se realiza sobre **PostgreSQL**.
