@@ -39,3 +39,10 @@ Aplicación de escritorio desarrollada en **Python** con **Tkinter** que permite
 2. Instala las dependencias necesarias:
    ```bash
    pip install numpy matplotlib psycopg2-binary
+
+   ## 👥 Autores
+
+- García Aarón (33.050.303)
+- González Andrea (32.502.537)
+- Moros Jacneris (32.737.261)
+- Rodríguez Sara (31.807.108)
